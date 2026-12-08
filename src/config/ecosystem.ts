@@ -23,8 +23,8 @@ export const supportOptions = [
   {
     id: "education-support",
     label: "Education support",
-    amountMinor: 450000,
-    amountPkr: 4500,
+    amountMinor: 250000,
+    amountPkr: 2500,
     currency: "PKR",
     recurring: false,
     description: "A one-time contribution designated to Hammad Foundation for academic books and learning materials.",
@@ -32,8 +32,8 @@ export const supportOptions = [
   {
     id: "student-essentials",
     label: "Student essentials support",
-    amountMinor: 750000,
-    amountPkr: 7500,
+    amountMinor: 430000,
+    amountPkr: 4300,
     currency: "PKR",
     recurring: false,
     description: "A one-time contribution designated to Hammad Foundation for school uniforms and essential supplies.",
@@ -41,8 +41,8 @@ export const supportOptions = [
   {
     id: "guardian-monthly",
     label: "Guardian monthly support",
-    amountMinor: 900000,
-    amountPkr: 9000,
+    amountMinor: 510000,
+    amountPkr: 5100,
     currency: "PKR",
     recurring: true,
     description: "A monthly contribution designated to Hammad Foundation for tuition, daily meals, and student care.",

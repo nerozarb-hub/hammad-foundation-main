@@ -79,7 +79,7 @@ test('redirects require HTTPS and genuine PayPro domains', () => {
   for (const url of ['https://paypro.com.pk.evil.test/', 'http://api.paypro.com.pk/', 'https://user:pass@api.paypro.com.pk/', 'https://evil.test/', 'https://api.paypro.com.pk:8443/', 'https://paypropayments.com.evil.com/']) assert.equal(isValidPayProDomain(url),false);
 });
 test('amount validation enforces fixed support tiers, precision and custom limits', () => {
-  assert.equal(validateDonationInput({amount:9000,donorName:'Test Donor',supportOptionId:'guardian-monthly'}).valid,true);
+  assert.equal(validateDonationInput({amount:5100,donorName:'Test Donor',supportOptionId:'guardian-monthly'}).valid,true);
   for (const amount of [10, true, null, '1e3', '100.001', 100]) assert.equal(validateDonationInput({amount,donorName:'Test Donor',supportOptionId:'guardian-monthly'}).valid,false);
   assert.equal(validateDonationInput({amount:100.01,donorName:'Test Donor',supportOptionId:'custom'}).valid,true);
   assert.equal(validateDonationInput({amount:100,donorName:'Test Donor',supportOptionId:'unknown'}).valid,false);
